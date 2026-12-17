@@ -1,0 +1,27 @@
+[project]
+name = "scholarmind"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rahaib Anas", email = "rahaibanas@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chroma",
+    "fastapi",
+    "langchain",
+    "langchain-chroma",
+    "langchain-community",
+    "langchain-openai",
+    "langgraph",
+    "mcp",
+    "openai",
+]
+
+[project.scripts]
+scholarmind = "scholarmind:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
